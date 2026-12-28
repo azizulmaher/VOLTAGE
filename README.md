@@ -96,7 +96,7 @@ To publish an update:
 
 ## 📌 Development
 
-VOLTAGE is an ongoing project. Future updates are planned to expand the game with improved menus, and further polish.
+VOLTAGE is an ongoing project. Future updates are planned to expand the game with further polish.
 
 The long-term goal is to develop VOLTAGE into a more complete volleyball experience, with online multiplayer as a future possibility.
 
