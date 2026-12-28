@@ -1,109 +1,113 @@
-# VOLTAGE 🏐
 
-**VOLTAGE** is a 3D arcade-style volleyball game focused on fast-paced gameplay, powerful attacks, unique characters, and competitive 3v3 matches.
 
-Inspired by the character-driven action of *The Spike Cross* and the 3D volleyball gameplay of *Just Volleyball*, VOLTAGE aims to combine accessible controls with satisfying volleyball mechanics and an energetic visual style.
+# VOLTAGE
 
-## 🎮 Features
+**An arcade-style 3D volleyball game.**
 
-- **3D Volleyball Gameplay** – Play in fully 3D volleyball matches.
-- **3v3 Matches** – Compete alongside AI teammates against an opposing team.
-- **15 Playable Characters** – Choose from a roster of unique characters.
-- **Character Roles & Stats** – Different roles provide stat bonuses and trade-offs.
-- **Special Effects** – Powerful actions can trigger unique visual effects.
-- **Chargeable Jump System** – Hold and release Space to control jump height.
-- **Timing System** – Use the visual timing indicator to improve your attacks and serves.
-- **AI Opponents** – Choose between Easy, Normal, and Hard difficulty.
-- **Practice Mode** – Experiment with the gameplay and improve your skills.
-- **Graphics Settings** – Adjust visual quality using graphics presets.
+VOLTAGE combines fast-paced 3D volleyball gameplay with expressive characters, strategic team building, competitive modes, and energetic arcade effects.
 
-## 🕹️ Controls
+## Features
 
-| Key / Input | Action |
+- **3D Volleyball Gameplay** — Serve, bump, set, spike, block, dive, and move around the court.
+- **15 Playable Characters** — Each with unique appearances, roles, stats, and animations.
+- **Character Roles & Stats** — Spiker, Setter, Blocker, Defender, Server, Jumper, and All-Rounder.
+- **Advanced AI** — Smarter positioning, teamwork, attacking, blocking, and defensive decisions.
+- **Five Maps** — Dreamscape, Jade Sanctuary, Frozen Summit, Tropical Paradise, and Grand Championship.
+- **Special Effects** — BOOM JUMP, POWER SMASH, IRON WALL, FLASH STEP, THUNDER SERVE, and PERFECT TOUCH.
+- **Ball Speed Indicator** — Displays the actual speed of the ball after contact.
+- **Multiple Game Modes** — Quick Match, Practice, Tournament, Custom Matches, and Training Challenges.
+- **Custom Matches 2.0** — Configure team sizes, characters, maps, match rules, difficulty, and modifiers.
+- **Graphics Settings** — Low, Medium, and High presets.
+- **Performance Optimisation** — Rendering and update optimisations designed to improve performance without changing the intended visuals.
+
+## Game Modes
+
+| Mode | Description |
 |---|---|
-| W A S D | Move |
+| Quick Match | Jump straight into a volleyball match. |
+| Practice | Practise mechanics without normal match pressure. |
+| Tournament | Compete through a tournament bracket. |
+| Custom Match | Configure your own match and teams. |
+| Training Challenges | Improve serving, spiking, blocking, defence, and setting. |
+
+## Controls
+
+| Input | Action |
+|---|---|
+| WASD | Move |
 | Mouse | Look around |
 | Arrow Keys | Look around |
-| Space (hold/release) | Charge and perform a jump |
+| Space | Charge and release jump |
 | E | Set |
-| Left Click | Spike / Ground Bump |
-| Right Click | Block |
+| Left Click | Spike / Ground bump |
+| Right Click | Block near the net |
 | Left Ctrl | Dive |
-| J | Toss / Serve |
-| F | Practice Ball |
-| Q | Toggle teammate movement |
-| P | Toggle practice / match |
-| Esc | Release mouse cursor |
+| J | Toss serve |
+| F | Practice ball |
+| Q | Toggle teammate LEAVE behaviour |
+| P | Toggle Practice / Match |
+| Esc | Release mouse pointer |
 
-*Some actions depend on your position and the current game situation.*
+*Some actions depend on the current gameplay situation.*
 
-## 🚀 Play VOLTAGE
+## Maps
 
-**Play online:**  
-https://azizulmaher.github.io/VOLTAGE/voltage.html
+1. **Dreamscape** — An open dreamlike environment with clouds, sky, and reflective ground.
+2. **Jade Sanctuary** — A traditional martial arts training ground inspired by Chinese wuxia and murim settings.
+3. **Frozen Summit** — A snowy mountain volleyball arena.
+4. **Tropical Paradise** — A tropical island-inspired court.
+5. **Grand Championship** — A professional indoor volleyball stadium.
 
-VOLTAGE runs directly in a desktop web browser. No installation is required.
+## Development Roadmap
 
-## 💻 Run Locally
+| Stage | Feature | Status |
+|---|---|---|
+| 1–4 | Core Gameplay Foundation | Complete |
+| 5 | Characters, Animations, Jump & Stats | Complete |
+| 7 | Graphics & Rendering | Complete |
+| 9 | Special Effects | Complete |
+| 10 | Ball Speed Indicator | Complete |
+| 11 | Maps | Complete |
+| 12 | Menu Overhaul | Complete |
+| 13 | Ball Physics Overhaul | Complete |
+| 14 | Performance Optimisation | Complete |
+| 15 | Gameplay Expansion | Complete |
+| 16 | Custom Matches 2.0 | Complete |
+| 17 | Advanced AI | Complete |
+| 18 | Awakening / Flow System | In Development |
+| 19 | Jumpsets & Quick Attacks | Planned |
+| 20 | Sounds & Music | Planned |
+| 21 | Final Polish & Testing | Planned |
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Start a local HTTP server in that folder.
+## Upcoming Features
 
-For Python, run:
+- **Awakening / Flow System:** A manually activated temporary boost to the player's highest effective stat.
+- **Jumpsets:** Jump-based setting with different trajectories and stat-based control.
+- **Quick Attacks:** Player-initiated attacks where an AI setter recognises the player's jump and performs a quick set.
+- **Sounds & Music:** Original gameplay sound effects, menu audio, and background music.
+- **Final Polish:** Comprehensive gameplay, animation, UI, audio, compatibility, and performance testing.
 
-```bash
-python -m http.server 8000
-```
+## Technology
 
-4. Open the following address in your browser:
-
-```text
-http://localhost:8000/voltage.html
-```
-
-A local server is recommended instead of opening the HTML file directly.
-
-## 🛠️ Technology
-
-- HTML
-- CSS
 - JavaScript
 - Three.js
+- HTML / CSS
+- ES Modules
 
-The production version is compiled into a single HTML file for straightforward hosting.
+## Running VOLTAGE
 
-## 📦 Project Structure
+Open the compiled `voltage.html` file through a compatible web server or visit the hosted GitHub Pages version.
 
-```text
-VOLTAGE/
-│
-├── voltage.html
-└── README.md
-```
+**Live Game:** https://azizulmaher.github.io/VOLTAGE/voltage.html
 
-The modular development source and native preview are maintained separately from the production deployment.
+## Project Direction
 
-## 🌐 Hosting
+VOLTAGE is being developed as an original arcade volleyball experience, with a long-term goal of supporting online 3v3 multiplayer.
 
-VOLTAGE is hosted using **GitHub Pages**.
-
-To publish an update:
-1. Build and test the latest production version.
-2. Replace `voltage.html` in the repository root.
-3. Commit and push the changes.
-4. GitHub Pages will publish the updated version.
-
-## 📌 Development
-
-VOLTAGE is an ongoing project. Future updates are planned to expand the game with further polish.
-
-The long-term goal is to develop VOLTAGE into a more complete volleyball experience, with online multiplayer as a future possibility.
-
-## 📄 License
-
-All original VOLTAGE game code, characters, designs, and assets are part of this project. Please do not redistribute or claim them as your own without permission.
+Character progression is intentionally excluded. The focus is on gameplay skill, team composition, character roles, and competitive matches.
 
 ---
 
-**VOLTAGE — Play with power.**
+**VOLTAGE — Own the Court.**
+
+
