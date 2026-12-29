@@ -1,33 +1,38 @@
 
 
+
+
 # VOLTAGE
 
-**An arcade-style 3D volleyball game.**
+**Own the Court.**
 
-VOLTAGE combines fast-paced 3D volleyball gameplay with expressive characters, strategic team building, competitive modes, and energetic arcade effects.
+VOLTAGE is an arcade-style 3D volleyball game combining fast-paced volleyball gameplay, expressive characters, strategic team building, competitive game modes, and anime-inspired music and effects.
 
 ## Features
 
 - **3D Volleyball Gameplay** — Serve, bump, set, spike, block, dive, and move around the court.
-- **15 Playable Characters** — Each with unique appearances, roles, stats, and animations.
+- **15 Playable Characters** — Distinct appearances, animations, roles, and stats.
 - **Character Roles & Stats** — Spiker, Setter, Blocker, Defender, Server, Jumper, and All-Rounder.
-- **Advanced AI** — Smarter positioning, teamwork, attacking, blocking, and defensive decisions.
-- **Five Maps** — Dreamscape, Jade Sanctuary, Frozen Summit, Tropical Paradise, and Grand Championship.
+- **Advanced AI** — Intelligent positioning, teamwork, attacking, blocking, and defensive decisions.
+- **Awakening / Flow System** — Temporarily boosts the player's highest effective stat.
+- **Jumpsets** — Perform elevated sets using the existing jump system.
+- **Quick Attacks** — Coordinate with an AI setter to perform faster attacks.
 - **Special Effects** — BOOM JUMP, POWER SMASH, IRON WALL, FLASH STEP, THUNDER SERVE, and PERFECT TOUCH.
-- **Ball Speed Indicator** — Displays the actual speed of the ball after contact.
-- **Multiple Game Modes** — Quick Match, Practice, Tournament, Custom Matches, and Training Challenges.
-- **Custom Matches 2.0** — Configure team sizes, characters, maps, match rules, difficulty, and modifiers.
+- **Ball Speed Indicator** — Displays actual ball speed after contact.
+- **Anime-Inspired Soundtrack** — Original music with unique themes for all five maps.
+- **Gameplay Audio** — Volleyball contact, movement, abilities, menus, and match feedback sounds.
+- **Audio Settings** — Independent volume controls and mute options.
 - **Graphics Settings** — Low, Medium, and High presets.
-- **Performance Optimisation** — Rendering and update optimisations designed to improve performance without changing the intended visuals.
+- **Performance Optimisation** — Rendering and update optimisations designed to improve performance while preserving visual quality.
 
 ## Game Modes
 
 | Mode | Description |
 |---|---|
 | Quick Match | Jump straight into a volleyball match. |
-| Practice | Practise mechanics without normal match pressure. |
+| Practice | Practise gameplay mechanics. |
 | Tournament | Compete through a tournament bracket. |
-| Custom Match | Configure your own match and teams. |
+| Custom Matches | Configure teams, characters, maps, and match rules. |
 | Training Challenges | Improve serving, spiking, blocking, defence, and setting. |
 
 ## Controls
@@ -38,7 +43,7 @@ VOLTAGE combines fast-paced 3D volleyball gameplay with expressive characters, s
 | Mouse | Look around |
 | Arrow Keys | Look around |
 | Space | Charge and release jump |
-| E | Set |
+| E | Set / Jumpset while airborne |
 | Left Click | Spike / Ground bump |
 | Right Click | Block near the net |
 | Left Ctrl | Dive |
@@ -52,11 +57,29 @@ VOLTAGE combines fast-paced 3D volleyball gameplay with expressive characters, s
 
 ## Maps
 
+<details>
+<summary>View all five maps</summary>
+
 1. **Dreamscape** — An open dreamlike environment with clouds, sky, and reflective ground.
 2. **Jade Sanctuary** — A traditional martial arts training ground inspired by Chinese wuxia and murim settings.
 3. **Frozen Summit** — A snowy mountain volleyball arena.
 4. **Tropical Paradise** — A tropical island-inspired court.
 5. **Grand Championship** — A professional indoor volleyball stadium.
+
+Each map features its own environment, court appearance, atmosphere, and original soundtrack.
+
+</details>
+
+## Special Abilities
+
+| Ability | Description |
+|---|---|
+| BOOM JUMP | Powerful jump effect |
+| POWER SMASH | Enhanced smash effect |
+| IRON WALL | Defensive block effect |
+| FLASH STEP | Speed-focused movement effect |
+| THUNDER SERVE | Powerful serve effect |
+| PERFECT TOUCH | Precision-focused contact effect |
 
 ## Development Roadmap
 
@@ -74,40 +97,34 @@ VOLTAGE combines fast-paced 3D volleyball gameplay with expressive characters, s
 | 15 | Gameplay Expansion | Complete |
 | 16 | Custom Matches 2.0 | Complete |
 | 17 | Advanced AI | Complete |
-| 18 | Awakening / Flow System | In Development |
-| 19 | Jumpsets & Quick Attacks | Planned |
-| 20 | Sounds & Music | Planned |
-| 21 | Final Polish & Testing | Planned |
-
-## Upcoming Features
-
-- **Awakening / Flow System:** A manually activated temporary boost to the player's highest effective stat.
-- **Jumpsets:** Jump-based setting with different trajectories and stat-based control.
-- **Quick Attacks:** Player-initiated attacks where an AI setter recognises the player's jump and performs a quick set.
-- **Sounds & Music:** Original gameplay sound effects, menu audio, and background music.
-- **Final Polish:** Comprehensive gameplay, animation, UI, audio, compatibility, and performance testing.
+| 18 | Awakening / Flow System | Complete |
+| 19 | Jumpsets & Quick Attacks | Complete |
+| 20 | Sounds & Music | Complete |
+| 21 | Final Polish & Testing | Upcoming |
 
 ## Technology
 
 - JavaScript
 - Three.js
-- HTML / CSS
+- HTML
+- CSS
 - ES Modules
 
 ## Running VOLTAGE
 
-Open the compiled `voltage.html` file through a compatible web server or visit the hosted GitHub Pages version.
+Open the compiled `voltage.html` file through a compatible web server or visit the hosted version.
 
 **Live Game:** https://azizulmaher.github.io/VOLTAGE/voltage.html
 
-## Project Direction
+## Future Plans
 
-VOLTAGE is being developed as an original arcade volleyball experience, with a long-term goal of supporting online 3v3 multiplayer.
+The next development stage focuses on comprehensive testing, bug fixes, animation improvements, UI refinement, audio balancing, code cleanup, and final release preparation.
 
-Character progression is intentionally excluded. The focus is on gameplay skill, team composition, character roles, and competitive matches.
+The long-term vision is to expand VOLTAGE into an online 3v3 multiplayer volleyball experience.
+
+Character progression is intentionally excluded. The focus remains on gameplay skill, team composition, character roles, and competitive matches.
 
 ---
 
 **VOLTAGE — Own the Court.**
-
 
