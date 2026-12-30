@@ -2884,7 +2884,7 @@ const Wire = (() => {
 })();
 // Stage 24.1: where the game server is. To change the hosted address, edit NET.production and rebuild,
 // or build with VOLTAGE_SERVER_URL=wss://your-service.onrender.com. No gameplay code needs to change.
-const NET = { local: 'ws://localhost:8080', production: '' };
+const NET = { local: 'ws://localhost:8080', production: 'wss://voltage-online-server.onrender.com' };
 
 const isLocal = host => /^(localhost|127\.\d+\.\d+\.\d+|\[::1\]|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+)$/.test(host);
 const hostOf = url => { try { const u = new URL(url); return /^wss?:$/.test(u.protocol) ? u.hostname : null; } catch (e) { return null; } };
