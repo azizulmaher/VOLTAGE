@@ -1,157 +1,103 @@
-
-
-
-
 # VOLTAGE 🏐
 ### OWN THE COURT.
 
-**A 3D arcade volleyball game inspired by anime sports games.**
+VOLTAGE is a 3D arcade volleyball game built for fast rallies, expressive characters, tactical team play, and competitive matches.
 
-VOLTAGE combines fast-paced volleyball gameplay, unique characters, special abilities, competitive game modes and immersive arenas.
+**Live game:** [Play VOLTAGE](https://azizulmaher.github.io/VOLTAGE/voltage.html)
 
-## 🎮 Game Features
+---
 
-### Gameplay
-- Real-time 3D volleyball.
-- 1v1, 2v2 and 3v3 offline matches through Custom Matches.
-- Serving, bumping, setting, spiking, blocking and diving.
-- Chargeable jumps and jumpsets.
-- Quick attacks.
-- Volleyball timing system.
-- Ball speed indicators.
-- Advanced AI opponents and teammates.
+## Features
 
-### Characters and Stats
+### Volleyball gameplay
+- Real-time 3D volleyball matches.
+- Serving, bumping, setting, spiking, blocking, and diving.
+- Chargeable jumps, jumpsets, and quick attacks.
+- Contact-timing feedback and ball-speed indicators.
+- Teammate and opponent AI.
+- Rally scoring, rotations, and standard three-touch play.
+
+### Characters and roles
 - 15 selectable characters.
-- Six gameplay stats:
-  - Spike Power
-  - Set Control
-  - Block Strength
-  - Movement Speed
-  - Serve Power
-  - Jump Height
-- Six different player roles.
-- Role-based stat bonuses and trade-offs.
-- Character-specific animations.
+- Six gameplay stats: Spike Power, Set Control, Block Strength, Movement Speed, Serve Power, and Jump Height.
+- Six player roles with distinct strengths and trade-offs.
+- Character-specific movement, action, and celebration animations.
 
-### Special Abilities
-- BOOM JUMP
-- POWER SMASH
-- IRON WALL
-- FLASH STEP
-- THUNDER SERVE
-- PERFECT TOUCH
+### Abilities and Flow
+- Character abilities, including Boom Jump, Power Smash, Iron Wall, Flash Step, Thunder Serve, and Perfect Touch.
+- Flow/Awakening system with a temporary performance boost.
+- Gameplay feedback and effects for ability activation.
 
-### Awakening / Flow
-- Build a Flow Meter through successful gameplay.
-- Activate a temporary boost to your character's highest effective stat.
-- Special visual effects and activation feedback.
-- Temporary 50% stat boost.
+### Arenas
+- Dreamscape
+- Jade Sanctuary
+- Frozen Summit
+- Tropical Paradise
+- Grand Championship
 
-## 🏟️ Maps
-
-VOLTAGE features five unique arenas:
-
-1. **Dreamscape** — A peaceful sky-inspired environment with reflective ground.
-2. **Jade Sanctuary** — A traditional Chinese martial arts training ground.
-3. **Frozen Summit** — A snowy mountain volleyball arena.
-4. **Tropical Paradise** — A tropical island-inspired sports environment.
-5. **Grand Championship** — A professional indoor volleyball stadium.
-
-## 🕹️ Game Modes
-
+### Game modes
 - Quick Match
 - Practice
 - Tournament
 - Training Challenges
-- Custom Matches 2.0
+- Custom Matches, with configurable teams, characters, rules, maps, difficulty, and modifiers.
 
-Custom Matches support configurable team sizes, character selection, match rules, maps, difficulty and modifiers.
-
-## ⚙️ Graphics and Performance
-
-- Low, Medium and High graphics presets.
-- Anti-aliasing and lighting improvements.
-- Rendering and update optimisation.
-- Culling systems.
-- FPS monitoring.
-- 240 FPS cap.
-- Special effects quality settings.
-
-## 🎵 Audio
-
-- Original anime-inspired music.
-- Unique soundtrack for each map.
-- Volleyball and character sound effects.
-- Special ability sounds.
-- Awakening audio.
-- Customisable audio volume settings.
-
-## 🌐 Future Development: VOLTAGE Online
-
-The next development chapter will introduce online multiplayer and a social lounge.
-
-### Online Multiplayer
-- Online 1v1.
-- Online 2v2.
-- Online 3v3.
-- Public matchmaking.
-- Private matches.
-- Room codes and invitations.
-- Friends and parties.
-
-### VOLTAGE Lounge
-
-A separate futuristic sports club environment designed purely for socialising.
-
-Planned features:
-- Public hangout instances.
-- Private lounges for friends.
-- Player avatars and movement.
-- Seating and social areas.
-- Emotes and preset quick-chat.
-- Ambient music and atmosphere.
-
-The lounge will remain lightweight and separate from volleyball gameplay to reduce unnecessary memory and performance usage.
-
-### Online Development Roadmap
-
-| Stage | Development |
-|---|---|
-| 21 | Final Polish & Testing — Complete |
-| 22 | Multiplayer Architecture |
-| 23 | Networking Foundation |
-| 24 | Online 1v1 |
-| 25 | Online 2v2 and 3v3 |
-| 26 | Matchmaking and Parties |
-| 27 | Futuristic Sports Club Lounge |
-| 28 | Lounge Networking |
-| 29 | Profiles and Social Features |
-| 30 | Optimisation and Security |
-| 31 | Online Release Preparation |
-
-*Online features are planned and are not currently available in the offline release.*
-
-## 🛠️ Technology
-
-- JavaScript
-- Three.js
-- HTML5
-- CSS
-- ES Modules
-- GitHub Pages
-
-## 🚀 Play
-
-[Play VOLTAGE on GitHub Pages](https://azizulmaher.github.io/VOLTAGE/voltage.html)
-
-## 📦 Project Status
-
-**Offline Development: Stages 1–21 Complete**
-
-The offline version has completed its planned development and final polish. Online multiplayer is the next major development chapter.
+### Presentation and options
+- Multiple graphics presets and performance settings.
+- Lighting, visual effects, and rendering optimisations.
+- Original music and map-specific soundtracks.
+- Volleyball, character, and ability sound effects.
+- Adjustable audio settings.
 
 ---
 
-# VOLTAGE
-### OWN THE COURT.
+## Online multiplayer
+
+VOLTAGE Online uses a separate Node.js WebSocket server. The game client is hosted as a static page on GitHub Pages; the server runs separately on Render.
+
+### Current online architecture
+- Private rooms with room codes.
+- Server-authoritative match simulation.
+- Client prediction and remote-player interpolation.
+- Reconnection support and AI takeover when a player disconnects.
+- Stage 26B server support for 1v1, 2v1, and 2v2 rooms, with AI filling unoccupied positions.
+
+**Deployment note:** The Stage 26B server is deployed separately. The Stage 26B experimental client is not the same file as the live `voltage.html`; publish the matching client build before describing Stage 26B multiplayer as available on the public game page.
+
+### Online services
+- Game client: GitHub Pages
+- WebSocket server: Render
+- Server health: [VOLTAGE server health](https://voltage-online-server.onrender.com/health)
+
+---
+
+## Technology
+
+- JavaScript (ES modules)
+- Three.js
+- HTML5 and CSS
+- Node.js and WebSocket for online services
+- GitHub Pages for the static game client
+- Render for the online server
+
+---
+
+## Repository
+
+This repository contains the browser game and its release HTML.
+
+- `voltage.html` — public game page.
+- `backups/` — preserved release backups.
+- Stage development and experimental builds are kept separate from the public release until they are ready to publish.
+
+For the online backend, see the [VOLTAGE Online Server repository](https://github.com/azizulmaher/VOLTAGE-ONLINE-SERVER).
+
+---
+
+## Project status
+
+VOLTAGE's core offline game is complete through Stage 21. Online development has progressed through the Stage 26B server, including 2v2 room support and compatibility with legacy 1v1 clients. Experimental client builds are tested separately before being promoted to the public game.
+
+---
+
+**VOLTAGE — OWN THE COURT.**
